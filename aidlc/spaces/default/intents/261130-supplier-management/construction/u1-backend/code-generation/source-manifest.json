@@ -1,0 +1,27 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-backend",
+  "version": 1,
+  "writes": [
+    {"path": "README.md"},
+    {"path": "backend/requirements.txt"},
+    {"path": "backend/pytest.ini"},
+    {"path": "backend/.gitignore"},
+    {"path": "backend/app/__init__.py"},
+    {"path": "backend/app/main.py"},
+    {"path": "backend/app/errors.py"},
+    {"path": "backend/app/api/__init__.py"},
+    {"path": "backend/app/api/suppliers.py"},
+    {"path": "backend/app/services/__init__.py"},
+    {"path": "backend/app/services/supplier_service.py"},
+    {"path": "backend/app/repositories/__init__.py"},
+    {"path": "backend/app/repositories/supplier_repository.py"},
+    {"path": "backend/app/schemas/__init__.py"},
+    {"path": "backend/app/schemas/supplier.py"},
+    {"path": "backend/tests/__init__.py"},
+    {"path": "backend/tests/conftest.py"},
+    {"path": "backend/tests/test_api.py"},
+    {"path": "backend/tests/test_repository.py"},
+    {"path": "backend/tests/test_service.py"}
+  ]
+}

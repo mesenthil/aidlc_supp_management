@@ -1,0 +1,1 @@
+backend\.venv\Scripts\python.exe -m pytest -c backend\pytest.ini backend\tests --cov=app --cov-fail-under=80 -q

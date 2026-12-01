@@ -1,0 +1,23 @@
+{
+  "stage": "nfr-design",
+  "unit": "u2-frontend",
+  "upstream_ids": ["NFR3.1","NFR3.2","NFR3.3","NFR3.4","NFR3.5","NFR4.1","NFR9.6","NFR9.7","NFR9.8","NFR9.9","NFR9.10","NFR9.11","NFR5.1","NFR5.2","NFR5.3","NFR5.4"],
+  "coverage": [
+    { "id": "NFR3.1", "status": "OK", "target": "D-P1 render response as is, no pagination" },
+    { "id": "NFR3.2", "status": "OK", "target": "D-P1, D-P5 backend filters, one request per action" },
+    { "id": "NFR3.3", "status": "OK", "target": "D-P2 search only on button, Enter or status change" },
+    { "id": "NFR3.4", "status": "OK", "target": "D-P3 busy signal disables actions" },
+    { "id": "NFR3.5", "status": "OK", "target": "D-P4 10 second timeout, no retry" },
+    { "id": "NFR4.1", "status": "OK", "target": "D-P6 Chrome and Edge desktop only" },
+    { "id": "NFR9.6", "status": "OK", "target": "D-S1 no auth code" },
+    { "id": "NFR9.7", "status": "OK", "target": "D-S2 no secrets in configuration" },
+    { "id": "NFR9.8", "status": "OK", "target": "D-S3 default interpolation, source search" },
+    { "id": "NFR9.9", "status": "OK", "target": "D-S4 client validation, server answer wins" },
+    { "id": "NFR9.10", "status": "OK", "target": "D-S5 relative /api only" },
+    { "id": "NFR9.11", "status": "OK", "target": "D-S6 error mapper shows only API message and fields" },
+    { "id": "NFR5.1", "status": "OK", "target": "D-S7 labels, aria-describedby, aria-invalid" },
+    { "id": "NFR5.2", "status": "OK", "target": "D-S8 banner roles" },
+    { "id": "NFR5.3", "status": "OK", "target": "D-S9 modal dialog focus handling" },
+    { "id": "NFR5.4", "status": "OK", "target": "D-S10 th scope col" }
+  ]
+}
